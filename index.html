@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I2P AI Co-Pilot Suite — Software Consulting Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #1a5276;
+      --blue-light: #2980b9;
+      --blue-dark: #0e2f44;
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #2c3e50;
+      --text-light: #7f8c8d;
+      --border: #dce1e6;
+      --accent: #27ae60;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      color: white;
+      padding: 48px 24px;
+      text-align: center;
+    }
+    header h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    header p { font-size: 16px; opacity: 0.85; max-width: 600px; margin: 0 auto; line-height: 1.6; }
+    .grid {
+      max-width: 1000px;
+      margin: -32px auto 48px;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+    .card .icon { font-size: 32px; margin-bottom: 12px; }
+    .card h2 { font-size: 18px; color: var(--blue); margin-bottom: 4px; }
+    .card .company { font-size: 13px; color: var(--text-light); margin-bottom: 12px; }
+    .card p { font-size: 14px; line-height: 1.6; color: var(--text); flex: 1; margin-bottom: 16px; }
+    .card .features { list-style: none; margin-bottom: 20px; }
+    .card .features li {
+      font-size: 13px;
+      padding: 4px 0;
+      color: var(--text);
+    }
+    .card .features li::before {
+      content: "✓ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .card a.btn {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      transition: background 0.15s;
+    }
+    .card a.btn:hover { background: var(--blue-light); }
+    .cta {
+      max-width: 700px;
+      margin: 0 auto 48px;
+      text-align: center;
+      padding: 0 24px;
+    }
+    .cta h2 { font-size: 22px; color: var(--blue-dark); margin-bottom: 12px; }
+    .cta p { font-size: 15px; color: var(--text-light); line-height: 1.6; margin-bottom: 16px; }
+    .cta a {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.15s;
+    }
+    .cta a:hover { background: #219a52; }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: var(--text-light);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>I2P AI Co-Pilot Suite</h1>
+    <p>AI-powered tools built for manufacturing companies. Each co-pilot is tailored to a specific business need — from technical support to operational analytics to marketing content.</p>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🔧</div>
+      <h2>PCI ProCal — Technical Expert</h2>
+      <div class="company">PCI ProCal</div>
+      <p>Instant answers to technical questions about PCI ProCal's product lines, sourced from engineering documentation with citations.</p>
+      <ul class="features">
+        <li>Knowledge base search</li>
+        <li>Cited answers from documentation</li>
+        <li>Reduces support ticket volume</li>
+      </ul>
+      <a href="https://joshmouch.github.io/pci-expert-demo/" class="btn">View Demo →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📊</div>
+      <h2>ESI Network — Operational Analytics</h2>
+      <div class="company">ESI Network</div>
+      <p>Ask questions about operational KPIs and get AI-powered analysis grounded in real production data. Spot trends and anomalies instantly.</p>
+      <ul class="features">
+        <li>Natural language KPI queries</li>
+        <li>OEE and production analysis</li>
+        <li>Trend detection and alerts</li>
+      </ul>
+      <a href="https://joshmouch.github.io/esi-analytics-demo/" class="btn">View Demo →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">✍️</div>
+      <h2>Industrial Image — Marketing Co-Pilot</h2>
+      <div class="company">Industrial Image</div>
+      <p>Generate professional marketing content for manufacturing companies — product copy, social posts, emails, and articles, all on-brand.</p>
+      <ul class="features">
+        <li>Product descriptions and copy</li>
+        <li>Social media content</li>
+        <li>Email campaigns and articles</li>
+      </ul>
+      <a href="https://joshmouch.github.io/marketing-copilot-demo/" class="btn">View Demo →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📋</div>
+      <h2>Lease-Tracker — Asset Management</h2>
+      <div class="company">I2P Network</div>
+      <p>Normalize and track leased equipment across the I2P manufacturing network. Clean data, consistent formats, actionable asset visibility.</p>
+      <ul class="features">
+        <li>Asset data normalization</li>
+        <li>Cross-company lease tracking</li>
+        <li>Automated data cleanup</li>
+      </ul>
+      <a href="#" class="btn" style="background: var(--text-light); cursor: default;">Coming Soon</a>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h2>Ready to see what AI can do for your operations?</h2>
+    <p>Each co-pilot is customized to your company's data, products, and workflows. Start with a demo, then go live with real AI-powered assistance.</p>
+    <a href="mailto:mcw@i2p-llc.com">Contact Us →</a>
+  </div>
+
+  <footer>
+    I2P AI Co-Pilot Suite · Software consulting for manufacturing
+  </footer>
+</body>
+</html>
